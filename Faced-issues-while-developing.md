@@ -42,4 +42,19 @@ task startFrontend(type: NpmTask) {
     args = ['start']
 }
 ```
-3. 
+3. After creating react project under `src/main`. We need to run below commands for removing `static` from the path of js, css and assets in generated html
+
+```
+// --> This command will create webpack.config.js file under config folder
+npm run eject
+
+``` 
+4. In webpack.config.js remove static from the output directory for js, css and asests folders
+5. Below changes need to done in package.json for creating static folder under resources
+```
+"scripts": {
+    "start": "node scripts/start.js",
+    "build": "node scripts/build.js && mv build ../../resources/static",
+    "test": "node scripts/test.js"
+  },
+```
