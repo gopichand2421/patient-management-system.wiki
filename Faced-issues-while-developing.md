@@ -49,7 +49,8 @@ task startFrontend(type: NpmTask) {
 npm run eject
 
 ``` 
-4. In webpack.config.js remove static from the output directory for js, css and asests folders
+4. In [webpack.config.js](https://github.com/gopichand2421/patient-management-system/blob/main/patient-management-ui/src/main/frontend/patient-ui/config/webpack.config.js) remove static from the output directory for js, css and asests folders
+
 5. Below changes need to done in package.json for creating static folder under resources
 ```
 "scripts": {
